@@ -2,6 +2,8 @@
 
 **Tech for Good Hackathon 2026** | Ocean Pollution theme
 
+📖 **First time?** Read the [Hackathon Day Guide](https://uncommonengineer.com/hackathon/get-started) to see how this fits into the day.
+
 ## Getting started
 
 1. Open this folder in **AWS Kiro**
@@ -33,3 +35,9 @@ A pollution reporting tool — **Water Watch NZ** — where people can report pl
 | `public/style.css` | All the styles — some useful classes already defined |
 | `public/app.js` | Client-side JavaScript — loads data from the server |
 | `requirements.md` | Your TODO list — start here |
+
+## 🆘 Need help?
+
+- [Hackathon Day Guide](https://uncommonengineer.com/hackathon/get-started) — full run-through of the hackathon day
+- [Prompt Library](https://uncommonengineer.com/hackathon/prompts) — prompts mapped to each TODO
+- [Troubleshooting](https://uncommonengineer.com/hackathon/troubleshooting) — fixes for common issues
